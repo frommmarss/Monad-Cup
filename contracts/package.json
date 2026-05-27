@@ -1,0 +1,19 @@
+{
+  "name": "monad-cup-contracts",
+  "version": "1.0.0",
+  "description": "Smart contracts for Monad Cup Tactical Manager",
+  "scripts": {
+    "compile": "hardhat compile",
+    "deploy:monad": "hardhat run scripts/deploy.ts --network monadTestnet",
+    "test": "hardhat test"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^5.0.0",
+    "@openzeppelin/contracts": "^5.0.0",
+    "hardhat": "^2.22.0",
+    "typescript": "^5.0.0"
+  },
+  "dependencies": {
+    "dotenv": "^17.4.2"
+  }
+}
